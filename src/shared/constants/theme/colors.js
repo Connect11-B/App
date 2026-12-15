@@ -64,9 +64,9 @@ export const PALETTE = {
   primaryLight: BRAND[100],
   primaryBackground: BRAND[50],
 
-  // 배경 & 서피스
+  // 배경
   background: COMMON.white,
-  backgroundSecondary: GRAY[50],
+  backgroundSecondary: "#FCFBFF",
   surface: COMMON.white,
   surfaceElevated: COMMON.white,
 

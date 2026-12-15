@@ -1,13 +1,13 @@
+import { COLORS } from "@shared/constants/theme";
 import { StyleSheet, Text, View } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
 
-export function HomeScreen() {
+export function RentalScreen() {
   return (
-    <SafeAreaView style={styles.container}>
+    <View style={styles.container}>
       <View style={styles.container}>
         <Text>로그인 성공</Text>
       </View>
-    </SafeAreaView>
+    </View>
   );
 }
 
@@ -18,5 +18,6 @@ const styles = StyleSheet.create({
     alignContent: "center",
     justifyContent: "center",
     fontSize: 24,
+    backgroundColor: COLORS.palette.backgroundSecondary,
   },
 });

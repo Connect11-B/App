@@ -1,9 +1,9 @@
 import axios from "axios";
 import { TokenStorage } from "./tokenStorage";
 
-const BASE_URL = process.env.EXPO_BASE_URL || "";
+export const BASE_URL = process.env.EXPO_BASE_URL || "";
 
-const apiHandler = axios.create({
+export const apiHandler = axios.create({
   baseURL: BASE_URL,
   timeout: 10000,
   headers: { "Content-Type": "application/json" },
