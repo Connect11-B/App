@@ -1,62 +1,112 @@
-import { FONT_WEIGHT, PALETTE } from "@shared/constants/theme";
+import {
+  FONT_WEIGHT,
+  PALETTE,
+  SEMANTIC,
+  SIZES,
+  SPACING,
+  TYPOGRAPHY,
+} from "@shared/constants/theme";
 import { StyleSheet } from "react-native";
 
 export const styles = StyleSheet.create({
   container: {
     flex: 1,
-    width: "100%",
-    backgroundColor: "white",
+    backgroundColor: PALETTE.background,
   },
-  textAreaContainer: {
-    flex: 1,
-    width: "100%",
+  scrollContent: {
+    flexGrow: 1,
     alignItems: "center",
-    paddingVertical: 75,
+    paddingTop: SPACING.xxxl,
+    paddingBottom: SPACING.lg,
+    paddingHorizontal: 46,
+    gap: SPACING.lg,
   },
-  logo_container: {
-    flex: 0.25,
-    justifyContent: "flex-end",
-    marginBottom: 15,
+  header: {
+    flexGrow: 1,
+    justifyContent: "center",
+    alignItems: "center",
+    gap: 12,
+    minHeight: 170,
   },
   logo: {
-    width: 210,
-    height: 100,
+    width: 216,
+    height: 64,
     resizeMode: "contain",
   },
-  scroll_container: {
+  tagline: {
+    ...TYPOGRAPHY.body2,
+    color: PALETTE.textSecondary,
+  },
+  screen: {
     flexGrow: 1,
-    marginBottom: 75,
-    paddingTop: 50,
-    paddingHorizontal: 60,
-    gap: 20,
-  },
-  form_container: {
     width: "100%",
-    alignItems: "center",
-    maxWidth: 400,
-    paddingHorizontal: 15,
-    gap: 30,
+    maxWidth: SIZES.maxWidth,
+    gap: SPACING.lg,
   },
-  confirm_container: {
-    flex: 1,
+  fields: {
+    gap: SPACING.xxl,
+    paddingHorizontal: 20,
+  },
+  field: {
+    marginBottom: 0,
+  },
+  footer: {
+    flexGrow: 1,
     justifyContent: "flex-end",
     alignItems: "center",
-    gap: 4,
+    gap: SPACING.xs,
   },
-  button_container: {
-    width: "100%",
-    height: 44,
+  submitButton: {
+    flex: 0,
+    minHeight: SIZES.buttonHeight,
   },
-  navigator_container: {
+  navigationRow: {
     flexDirection: "row",
-    gap: 10,
+    justifyContent: "center",
+    flexWrap: "wrap",
+    gap: SPACING.sm,
+  },
+  hint: {
+    ...TYPOGRAPHY.caption,
+    color: PALETTE.textSecondary,
   },
   caption: {
+    ...TYPOGRAPHY.caption,
     fontWeight: FONT_WEIGHT.semiBold,
     color: PALETTE.textBrand,
   },
-  nav_text: {
+  navigationLink: {
+    ...TYPOGRAPHY.caption,
     fontWeight: FONT_WEIGHT.semiBold,
     color: PALETTE.brand[800],
+  },
+});
+
+export const signupStyles = StyleSheet.create({
+  row: {
+    flexDirection: "row",
+    alignItems: "flex-end",
+    gap: SPACING.sm,
+  },
+  rowField: {
+    flex: 1,
+    minWidth: 0,
+  },
+  countdown: {
+    position: "absolute",
+    top: "100%",
+    alignSelf: "center",
+    ...TYPOGRAPHY.caption,
+    color: PALETTE.textSecondary,
+  },
+  message: {
+    ...TYPOGRAPHY.body2,
+    color: SEMANTIC.errorDark,
+    marginTop: 12,
+  },
+  verifiedText: {
+    marginTop: SPACING.xs,
+    ...TYPOGRAPHY.body2,
+    color: SEMANTIC.successDark,
   },
 });

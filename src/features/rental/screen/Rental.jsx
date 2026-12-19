@@ -1,7 +1,7 @@
 import { StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
-export function HomeScreen() {
+export function RentalScreen() {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.container}>
