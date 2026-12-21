@@ -1,9 +1,11 @@
+import { GuideScreen } from "@features/guide";
+import { InquiryScreen } from "@features/inquiry";
 import { RentalScreen } from "@features/rental/screen/Rental";
+import { RentalStatusScreen } from "@features/rentalStatus";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { BottomTabBar } from "@shared/components/bottomTabBar/BottomTabBar";
 import { Header } from "@shared/components/header/Header";
 import { ROUTES } from "@shared/constants/routes";
-import { GuideScreen, InquiryScreen, RentalStatusScreen } from "./RootStackNavigator";
 
 const Tab = createBottomTabNavigator();
 

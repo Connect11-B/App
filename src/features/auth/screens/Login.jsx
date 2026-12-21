@@ -47,7 +47,7 @@ export function LoginScreen() {
       setLoading(false);
     }
     if (isValid) {
-      return navigation.navigate(ROUTES.Home);
+      return navigation.navigate(ROUTES.Main);
     } else setError("이메일과 비밀번호를 다시 확인해주세요");
   };
 
