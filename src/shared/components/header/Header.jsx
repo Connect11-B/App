@@ -23,12 +23,14 @@ export const Header = ({
   showCancel = false,
   showGoBack = false,
   safeAreaTop = true,
+  onPressLogo,
   style,
 }) => {
   const navigation = useNavigation();
   const insets = useSafeAreaInsets();
 
-  const onPressLogo = () => navigation.reset({ index: 0, routes: { name: ROUTES.Main } });
+  const handlePressLogo =
+    onPressLogo ?? (() => navigation.reset({ index: 0, routes: [{ name: ROUTES.Main }] }));
   const onPressProfile = () => navigation.navigate(ROUTES.Profile);
 
   return (
@@ -43,7 +45,7 @@ export const Header = ({
             accessibilityRole={"logo"}
             accessibilityLabel="빌리지"
             hitSlop={8}
-            onPress={onPressLogo}
+            onPress={handlePressLogo}
             style={({ pressed }) => [pressed && styles.pressed]}
           >
             <Image
@@ -59,7 +61,11 @@ export const Header = ({
         {!showCancel ? (
           Profile(onPressProfile)
         ) : (
-          <Pressable onPress={() => navigation.goBack}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="닫기"
+            onPress={() => navigation.goBack()}
+          >
             <Ionicons name="close" size={24} color="black" />
           </Pressable>
         )}
