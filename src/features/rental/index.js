@@ -1,1 +1,1 @@
-export { Home } from "./screen/Rental";
+export { RentalScreen } from "./screen/Rental";
