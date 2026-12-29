@@ -4,8 +4,8 @@ export const ROUTES = {
   Signup: "Signup",
   Main: "Main",
   Rental: "Rental",
+  RentalStatus: "RentalStatus",
   Guide: "Guide",
   Inquiry: "Inquiry",
-  RentalStatus: "RentalStatus",
   Profile: "Profile",
 };
