@@ -1,7 +1,7 @@
 import axios from "axios";
 import { TokenStorage } from "./tokenStorage";
 
-export const BASE_URL = process.env.EXPO_BASE_URL || "";
+export const BASE_URL = process.env.EXPO_API_BASE_URL || "";
 
 export const apiHandler = axios.create({
   baseURL: BASE_URL,
